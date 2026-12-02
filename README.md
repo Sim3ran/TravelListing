@@ -114,6 +114,7 @@ TravelListing/
 ├── schema.js
 ├── package.json
 └── package-lock.json
+```
 
 ## Application Preview
 
