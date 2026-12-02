@@ -79,42 +79,35 @@ The application provides user authentication, listing management, image uploads,
 
 ## Project Structure
 
+```text
 TravelListing/
-│
 ├── controllers/
 │   ├── listings.js
 │   ├── reviews.js
 │   └── users.js
-│
 ├── init/
 │   ├── data.js
 │   └── index.js
-│
 ├── models/
 │   ├── listing.js
 │   ├── review.js
 │   └── user.js
-│
 ├── public/
 │   ├── css/
 │   └── js/
-│
 ├── routes/
 │   ├── listing.js
 │   ├── review.js
 │   └── user.js
-│
 ├── utils/
 │   ├── ExpressError.js
 │   └── wrapAsync.js
-│
 ├── views/
 │   ├── includes/
 │   ├── layouts/
 │   ├── listings/
 │   ├── users/
 │   └── error.ejs
-│
 ├── app.js
 ├── cloudConfig.js
 ├── middleware.js
